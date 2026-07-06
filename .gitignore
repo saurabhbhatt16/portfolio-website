@@ -1,0 +1,54 @@
+node_modules/
+dist/
+.vite/
+build/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+*.tgz
+
+# Env
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon
+
+# IDEs
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+lerna-debug.log*
+
+# Mac
+*.DS_Store
+
+# Windows
+Thumbs.db
+
+# Optional npm cache
+.npm
+.npmrc
+
+# Storybook
+storybook-static/
+
+# TypeScript
+*.tsbuildinfo
+
+# JetBrains
+out/
